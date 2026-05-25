@@ -1,0 +1,4 @@
+<string>:4: DtypeWarning: Columns (0) have mixed types. Specify dtype option on import or set low_memory=False.
+Traceback (most recent call last):
+  File "<string>", line 16, in <module>
+NameError: name 'gene' is not defined

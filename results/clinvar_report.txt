@@ -1,0 +1,28 @@
+ClinVar Variant Report
+======================
+
+Total variants: 341122
+Unique genes: 5553
+Unique conditions: 49252
+
+Top 10 genes by variant count:
+  TTN: 5858
+  BRCA2: 5581
+  NF1: 5400
+  BRCA1: 4071
+  ATM: 3770
+  FBN1: 3574
+  APC: 2566
+  MSH6: 2264
+  PKD1: 2184
+  DMD: 2128
+
+Variant types:
+  single_nucleotide_variant: 188071
+  Deletion: 91360
+  Duplication: 36561
+  Microsatellite: 11270
+  Indel: 7651
+  Insertion: 6087
+  Inversion: 119
+  Variation: 3

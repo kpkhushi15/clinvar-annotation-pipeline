@@ -1,0 +1,10 @@
+data/
+work/
+results/
+.nextflow/
+.nextflow.log*
+*.gz
+*.vcf
+venv/
+__pycache__/
+*.pyc
