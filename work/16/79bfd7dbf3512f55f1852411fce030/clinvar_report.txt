@@ -1,4 +1,0 @@
-ClinVar Variant Report
-======================
-
-Total variants: 341122

@@ -1,3 +1,0 @@
-2026-05-25 16:49:40	35.7s	tiny_shaw	ERR	916b6a262ce233f75f1f62f50981b30e	668ed401-469b-4359-996f-efeb326245f2	nextflow run main.nf
-2026-05-25 16:52:09	25.6s	drunk_fermi	ERR	916b6a262ce233f75f1f62f50981b30e	139a4cea-4dc6-4e93-9468-020bdcfdb724	nextflow run main.nf
-2026-05-25 17:05:13	2.8s	suspicious_varahamihira	OK	6b47e07663f113e2efb7adb48f1daed9	139a4cea-4dc6-4e93-9468-020bdcfdb724	nextflow run main.nf -resume
